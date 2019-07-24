@@ -1,5 +1,5 @@
 # Habitat ROS Interface
-![test](https://github.com/brucecui97/habitat_interface/blob/brucecui97-patch-1/batch_obs_envs.png)
+![test](batch_obs_envs.png)
 ## Motivation
 Real world robots move in a continous environment. To this end, we aim to to build on top of the existing Habitat simulator to create a realistic agent transversing through the highly photorealistic 3D environments with ROS connectivity.
 [[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
