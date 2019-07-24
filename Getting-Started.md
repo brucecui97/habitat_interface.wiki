@@ -2,7 +2,7 @@
 
 ## Motivation
 Real world robots move in a continous environment. To this end, we aim to to build on top of the existing Habitat simulator to create a realistic agent transversing through the highly photorealistic 3D environments with ROS connectivity.
-
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 ## Goals
 
 1. Connect Habitat simulator environment with ROS so that traditional ROS packages for SLAM and navigation can be used​
